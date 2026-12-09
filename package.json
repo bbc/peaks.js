@@ -86,7 +86,7 @@
     "karma-safari-launcher": "~1.0.0",
     "karma-spec-reporter": "~0.0.36",
     "mocha": "~11.2.2",
-    "rollup": "~4.40.1",
+    "rollup": "~4.70.1",
     "rollup-plugin-peer-deps-external": "~2.2.4",
     "serve": "~14.2.3",
     "sinon": "~20.0.0",
